@@ -1,10 +1,10 @@
 {
-  "name": "IA générative : Claude Code (skills, agents), ChatGPT",
+  "name": "IA générative : Claude Code (skills, agents)",
   "category": "ia",
   "level": "",
   "visible": true,
   "order": 10,
   "en": {
-    "name": "Generative AI: Claude Code (skills, agents), ChatGPT"
+    "name": "Generative AI: Claude Code (skills, agents)"
   }
 }
