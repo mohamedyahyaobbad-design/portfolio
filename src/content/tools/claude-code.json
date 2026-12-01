@@ -1,0 +1,15 @@
+{
+  "name": "Claude Code",
+  "logo": "",
+  "category": "autre",
+  "level": "",
+  "url": "https://claude.com/claude-code",
+  "visible": true,
+  "order": 200,
+  "fr": {
+    "description": "Assistant IA que j’utilise avec des skills pour accélérer mes audits SEO, mes contenus et mes rapports."
+  },
+  "en": {
+    "description": "AI assistant I use with skills to speed up my SEO audits, content and reports."
+  }
+}

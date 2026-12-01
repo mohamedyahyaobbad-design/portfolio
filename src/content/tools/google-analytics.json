@@ -1,0 +1,15 @@
+{
+  "name": "Google Analytics",
+  "logo": "",
+  "category": "analytics",
+  "level": "",
+  "url": "https://analytics.google.com",
+  "visible": true,
+  "order": 75,
+  "fr": {
+    "description": "Certifié Google Analytics : suivi du trafic, des conversions et du comportement des visiteurs (GA4)."
+  },
+  "en": {
+    "description": "Google Analytics certified: tracking traffic, conversions and visitor behaviour (GA4)."
+  }
+}
