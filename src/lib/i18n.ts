@@ -45,6 +45,7 @@ export const skillCategories: { id: string; fr: string; en: string }[] = [
   { id: 'analytics', fr: 'Analyse & Reporting', en: 'Analytics & Reporting' },
   { id: 'research', fr: 'Recherche & Veille', en: 'Research & Insights' },
   { id: 'design', fr: 'Design & Communication', en: 'Design & Communication' },
+  { id: 'ia', fr: 'Outils / Compétences IA', en: 'AI Tools & Skills' },
   { id: 'autre', fr: 'Autres', en: 'Other' },
 ];
 
